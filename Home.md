@@ -2,13 +2,13 @@
 
 ***
 
-**## About**
+##**About**
 
-**## Design ideas**
+##**Design ideas**
 
-**## Story ideas**
+##**Story ideas**
 
-**## Helpful Resources**
+##**Helpful Resources**
 
 
 

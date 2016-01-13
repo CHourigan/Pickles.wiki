@@ -72,6 +72,9 @@ These are links that should help you learn more about Unity. Before you start a 
 
 <a name="git"/>
 ### **Git Help** 
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
+  * Markdown Language is what's used in the Wiki documents. This cheatsheet might provide some  
+    useful tips to get acquainted with it. If you need help, don't be afraid to ask me.
 * I'll add some here in a bit...
 
 

@@ -55,6 +55,11 @@ These are links that should help you learn more about Unity. Before you start a 
  * ### **Super Star Wars**  
 [![alt text][6]][5]
 
+ * ### **Metal Slug 3**
+[![alt text][10]][9]
+
+ * ### **Mercenary Kings (Like this a lot actually)**
+[![alt text][8]][7]
 ***
 
 <a name="music"/>
@@ -76,3 +81,7 @@ These are links that should help you learn more about Unity. Before you start a 
 [4]: https://i.ytimg.com/vi/glTWKIy6mVM/hqdefault.jpg
 [5]: https://www.youtube.com/watch?v=bb39BV6Gs40
 [6]: http://www.scifinow.co.uk/wp-content/uploads/2012/07/Super-Star-Wars.jpg
+[7]: https://www.youtube.com/watch?v=rWXdNHFcCS4
+[8]: http://www.co-optimus.com/images/upload/image/reviews/Mercenary%20Kings/MercenaryKings04.jpg
+[9]: https://www.youtube.com/watch?v=c0aPKy8-qsE
+[10]: http://cdn2.ubergizmo.com/wp-content/uploads/2014/02/metal-slug-3-big.jpg

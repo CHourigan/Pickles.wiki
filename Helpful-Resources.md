@@ -1,1 +1,78 @@
 # **Helpful Resources**
+
+## **Contents**  
+1. [Helpful Unity Links](#unity)
+2. [Sprite Sheets](#sprites)
+3. [Gameplay Inspiration](#inspiration)
+4. [Music](#music)  
+5. [Git Help](#git)
+
+***
+
+<a name="unity"/>
+### **Helpful Unity Links**
+These are links that should help you learn more about Unity. Before you start a tutorial make sure that the **version is 4.6 or above** in the tutorial or make sure that the tutorial is less than about **6 months old**.
+
+* [Unity Website](https://unity3d.com)  
+  * Main Unity page (**BE SURE TO DOWNLOAD 4.6 OR ABOVE**)
+* [Asset Store](https://www.assetstore.unity3d.com/en/)  
+  * This store has a bunch of pre made scripts, projects, sprites, 3d characters, and all sorts of shit.  
+    Not all of it is free but, some of it might be worth looking into in the future.
+* [Official Unity 2D tutorials](https://unity3d.com/learn/tutorials/topics/2d-game-creation)  
+  * These are Unity's official tutorials from their website. I haven't taken a look at them yet, but  
+    they may be of some use to us.
+* [2D Roguelike tutorial](https://unity3d.com/learn/tutorials/projects/2d-roguelike-tutorial)  
+  * This is a tutorial for a sample project that Unity has. Just another way for us to build up on our  
+    2d skills. 
+* [/r/Unity2D](https://www.reddit.com/r/unity2D)  
+  * Always good for questions and just seeing a general community. Not to mention examples of games that   
+    were built
+    in Unity
+
+***
+
+<a name="sprites"/>
+### **Sprite Sheets**
+* [The Spriters Resource](http://www.spriters-resource.com)    
+  * This site has all kinds of classic sprite sheets that we can use as placeholders until we create our own
+   sprites.  
+* [/r/PixelArt](https://www.reddit.com/r/PixelArt/)  
+  * This subbreddit has a lot of amateur Pixel Art work that we can draw inspiration from. There is also a
+   community who will provide mostly constructive criticism and feedback.
+* [Gimp](https://www.gimp.org/downloads/)
+  * Basically free version of Photoshop
+
+***
+
+<a name="inspiration"/>
+### **Inspiration** (click to see video)
+ * ### **Megaman X**  
+[![alt text][2]][1]
+  
+ * ### **Contra III: The Alien Wars (Personal Fav)**  
+[![alt text][4]][3]  
+    
+ * ### **Super Star Wars**  
+[![alt text][6]][5]
+
+***
+
+<a name="music"/>
+### **Music** 
+* [SNES Soundfonts](http://www.williamkage.com/snes_soundfonts/)
+* More to come...
+
+
+***
+
+<a name="git"/>
+### **Git Help** 
+* I'll add some here in a bit...
+
+
+[1]: https://www.youtube.com/watch?v=wd2NqblSmIY
+[2]: http://s.emuparadise.org/fup/up/34557-Megaman_X_(Europe)-1.jpg
+[3]: https://www.youtube.com/watch?v=2LiqylDYGgo
+[4]: https://i.ytimg.com/vi/glTWKIy6mVM/hqdefault.jpg
+[5]: https://www.youtube.com/watch?v=bb39BV6Gs40
+[6]: http://www.scifinow.co.uk/wp-content/uploads/2012/07/Super-Star-Wars.jpg

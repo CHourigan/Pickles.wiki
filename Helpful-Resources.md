@@ -26,8 +26,9 @@ These are links that should help you learn more about Unity. Before you start a 
     2d skills. 
 * [/r/Unity2D](https://www.reddit.com/r/unity2D)  
   * Always good for questions and just seeing a general community. Not to mention examples of games that   
-    were built
-    in Unity
+    were built in Unity  
+* [Megaman simple clone](https://www.packtpub.com/books/content/megaman-clone-unity-part-2)  
+  * Only glanced at this, but may be a way to get some foundation set.
 
 ***
 

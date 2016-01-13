@@ -45,7 +45,9 @@ These are links that should help you learn more about Unity. Before you start a 
 ***
 
 <a name="inspiration"/>
-### **Inspiration** (click to see video)
+### **Inspiration** (click the pictures to see game play)
+I'd recommend playing at least a little of each of these (either through emulation or buying the game).  
+  
  * ### **Megaman X**  
 [![alt text][2]][1]
   

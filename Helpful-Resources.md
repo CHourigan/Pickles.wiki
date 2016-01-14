@@ -28,8 +28,8 @@ These are links that should help you learn more about Unity. Before you start a 
   * Always good for questions and just seeing a general community. Not to mention examples of games that   
     were built in Unity  
 * [Megaman simple clone](https://www.packtpub.com/books/content/megaman-clone-unity-part-2)  
-  * Only glanced at this, but may be a way to get some foundation set.  
-*[Udemy Physics Course](https://www.udemy.com/gamephysics/)  
+  * Only glanced at this, but may be a way to get some foundation set.    
+* [Udemy Physics Course](https://www.udemy.com/gamephysics/)    
   * Not terribly important right now, but could come in handy later.
 
 ***

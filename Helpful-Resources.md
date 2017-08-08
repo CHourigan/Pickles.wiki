@@ -1,15 +1,69 @@
 # **Helpful Resources**
 
 ## **Contents**  
-1. [Helpful Unity Links](#unity)
-2. [Sprite Sheets](#sprites)
-3. [Gameplay Inspiration](#inspiration)
-4. [Music](#music)  
-5. [Git Help](#git)
+
+1. [Sprite Sheets](#sprite-sheets)
+2. [Gameplay Inspiration](#inspiration-click-the-pictures-to-see-game-play)
+3. [Music](#music)  
+4. [Git Help](#git-help)
+5. [Helpful Unity Links (Ignore for now)](#helpful-unity-links)
 
 ***
 
-<a name="unity"/>
+
+
+
+
+### **Sprite Sheets**
+Game maker has its own Sprite creator tool, but these can be good references
+* [The Spriters Resource](http://www.spriters-resource.com)    
+  * This site has all kinds of classic sprite sheets that we can use as placeholders until we create our own
+   sprites.  
+* [/r/PixelArt](https://www.reddit.com/r/PixelArt/)  
+  * This subbreddit has a lot of amateur Pixel Art work that we can draw inspiration from. There is also a
+   community who will provide mostly constructive criticism and feedback.
+
+
+***
+
+
+### **Inspiration** (click the pictures to see game play)
+I'd recommend playing at least a little of each of these (either through emulation or buying the game).  
+  
+ * ### **Megaman X**  
+[![alt text][2]][1]
+  
+ * ### **Contra III: The Alien Wars (Personal Fav)**  
+[![alt text][4]][3]  
+    
+ * ### **Super Star Wars**  
+[![alt text][6]][5]
+
+ * ### **Metal Slug 3**
+[![alt text][10]][9]
+
+ * ### **Mercenary Kings (Like this a lot actually)**
+[![alt text][8]][7]
+***
+
+
+### **Music** 
+* [SNES Soundfonts (old school VST Instruments for music)](http://www.williamkage.com/snes_soundfonts/)
+* [Sforzando (IDE for music)](https://www.plogue.com/products/sforzando/)
+* More to come...
+
+
+***
+
+
+### **Git Help** 
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
+  * Markdown Language is what's used in the Wiki documents. This cheatsheet might provide some  
+    useful tips to get acquainted with it. If you need help, don't be afraid to ask me.
+* I'll add some here in a bit...
+
+***
+
 ### **Helpful Unity Links**
 These are links that should help you learn more about Unity. Before you start a tutorial make sure that the **version is 4.6 or above** in the tutorial or make sure that the tutorial is less than about **6 months old**.
 
@@ -33,54 +87,6 @@ These are links that should help you learn more about Unity. Before you start a 
   * Not terribly important right now, but could come in handy later.
 
 ***
-
-<a name="sprites"/>
-### **Sprite Sheets**
-* [The Spriters Resource](http://www.spriters-resource.com)    
-  * This site has all kinds of classic sprite sheets that we can use as placeholders until we create our own
-   sprites.  
-* [/r/PixelArt](https://www.reddit.com/r/PixelArt/)  
-  * This subbreddit has a lot of amateur Pixel Art work that we can draw inspiration from. There is also a
-   community who will provide mostly constructive criticism and feedback.
-* [Gimp](https://www.gimp.org/downloads/)
-  * Basically free version of Photoshop
-
-***
-
-<a name="inspiration"/>
-### **Inspiration** (click the pictures to see game play)
-I'd recommend playing at least a little of each of these (either through emulation or buying the game).  
-  
- * ### **Megaman X**  
-[![alt text][2]][1]
-  
- * ### **Contra III: The Alien Wars (Personal Fav)**  
-[![alt text][4]][3]  
-    
- * ### **Super Star Wars**  
-[![alt text][6]][5]
-
- * ### **Metal Slug 3**
-[![alt text][10]][9]
-
- * ### **Mercenary Kings (Like this a lot actually)**
-[![alt text][8]][7]
-***
-
-<a name="music"/>
-### **Music** 
-* [SNES Soundfonts](http://www.williamkage.com/snes_soundfonts/)
-* More to come...
-
-
-***
-
-<a name="git"/>
-### **Git Help** 
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
-  * Markdown Language is what's used in the Wiki documents. This cheatsheet might provide some  
-    useful tips to get acquainted with it. If you need help, don't be afraid to ask me.
-* I'll add some here in a bit...
 
 
 [1]: https://www.youtube.com/watch?v=wd2NqblSmIY

@@ -2,6 +2,7 @@ I'll be slowly adding things on to this page over time. For now, you can just ig
 
 ## **Contents**  
 
+1. [Game Maker Studio](#game-maker-studio)
 1. [Sprite Sheets](#sprite-sheets)
 2. [Gameplay Inspiration](#inspiration-click-the-pictures-to-see-game-play)
 3. [Music](#music)  
@@ -9,16 +10,29 @@ I'll be slowly adding things on to this page over time. For now, you can just ig
 5. [Helpful Unity Links (Ignore for now)](#helpful-unity-links)
 
 ***
+## **Game Maker Studio**
+I'm thinking Game Maker is a good place to start out. The programming language is based off of C++ I believe and the built in sprite creator is super convenient. Not to mention, some awesome indie games have been made with this thing.
+* ### Game Maker Links
+  * [Game Maker Documentation](https://docs.yoyogames.com/)
+    * The Documentation is actually very well done in my opinion and is definitely going to come in handy
+  * More to come...
+* ### Popular Game Maker Games
+  Click the images to see gameplay for each game.
+  * ### Undertale
+     This video doesn't do the game justice. Seriously one of my favorite games ever. So funny.  
 
+     [![alt text][11]][12]  
+  
+  * ### Hotline Miami 1&2  
+     Br00tal game and really hard, but super addicting.  
+  
+     [![alt text][13]][14]
 
-
-
-
-### **Sprite Sheets**
+***
+## **Sprite Sheets**
 Game maker has its own Sprite creator tool, but these can be good references
 * [The Spriters Resource](http://www.spriters-resource.com)    
-  * This site has all kinds of classic sprite sheets that we can use as placeholders until we create our own
-   sprites.  
+  * This site has all kinds of classic sprite sheets that we can use as references and for placeholders until we create our own sprites.  
 * [/r/PixelArt](https://www.reddit.com/r/PixelArt/)  
   * This subbreddit has a lot of amateur Pixel Art work that we can draw inspiration from. There is also a
    community who will provide mostly constructive criticism and feedback.
@@ -27,7 +41,7 @@ Game maker has its own Sprite creator tool, but these can be good references
 ***
 
 
-### **Inspiration** (click the pictures to see game play)
+## **Inspiration** (click the pictures to see game play)
 I'd recommend playing at least a little of each of these (either through emulation or buying the game).  
   
  * ### **Megaman X**  
@@ -47,7 +61,7 @@ I'd recommend playing at least a little of each of these (either through emulati
 ***
 
 
-### **Music** 
+## **Music** 
 * [SNES Soundfonts (old school VST Instruments for music)](http://www.williamkage.com/snes_soundfonts/)
 * [Sforzando (IDE for music)](https://www.plogue.com/products/sforzando/)
 * More to come...
@@ -56,7 +70,7 @@ I'd recommend playing at least a little of each of these (either through emulati
 ***
 
 
-### **Git Help** 
+## **Git Help** 
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
   * Markdown Language is what's used in the Wiki documents. This cheatsheet might provide some  
     useful tips to get acquainted with it. If you need help, don't be afraid to ask me.
@@ -64,7 +78,7 @@ I'd recommend playing at least a little of each of these (either through emulati
 
 ***
 
-### **Helpful Unity Links**
+## **Helpful Unity Links**
 These are links that should help you learn more about Unity. Before you start a tutorial make sure that the **version is 4.6 or above** in the tutorial or make sure that the tutorial is less than about **6 months old**.
 
 * [Unity Website](https://unity3d.com)  
@@ -99,3 +113,7 @@ These are links that should help you learn more about Unity. Before you start a 
 [8]: http://www.co-optimus.com/images/upload/image/reviews/Mercenary%20Kings/MercenaryKings04.jpg
 [9]: https://www.youtube.com/watch?v=c0aPKy8-qsE
 [10]: http://cdn2.ubergizmo.com/wp-content/uploads/2014/02/metal-slug-3-big.jpg
+[11]: http://geekandsundry.com/wp-content/uploads/2015/10/undertale5.jpg
+[12]: https://www.youtube.com/watch?v=TbyiFK9hZLw
+[13]: http://cdn.akamai.steamstatic.com/steam/apps/219150/header.jpg?t=1498680087
+[14]: https://www.youtube.com/watch?v=2n_BinoS1Ug

@@ -2,7 +2,7 @@
 
 ***
 
-##**Contents**
+## **Contents**
 1. [[About|About]]  
 2. [[Design ideas|Design Ideas]] 
 3. [[Story ideas|Story Ideas]]  

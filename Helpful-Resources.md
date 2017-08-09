@@ -1,5 +1,5 @@
-# **Helpful Resources**
 I'll be slowly adding things on to this page over time. For now, you can just ignore the unity stuff.
+
 ## **Contents**  
 
 1. [Sprite Sheets](#sprite-sheets)

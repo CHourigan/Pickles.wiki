@@ -27,7 +27,19 @@ I'm thinking Game Maker is a good place to start out. The programming language i
      Br00tal game and really hard, but super addicting.  
   
      [![alt text][13]][14]
+  
+  * ### Hyperlight Drifter
+     Never played this game but it got rave reviews
+     
+     [![alt text][15]][16]  
 
+* ### Tutorials
+  Here a some tutorials on Game Maker. If you find any others please add them.
+  * [Heartbeast (Youtube)](https://www.youtube.com/channel/UCrHQNOyU1q6BFEfkNq2CYMA)
+    * Free tutorials and there is even a series about platform shooters. The Project2 on this repo is from that series.
+  * [Heartbeast Udemy Classes](https://www.udemy.com/user/benjamin241/)
+    * These classes aren't free, but you can find coupons that will bring the price down to $10 all the time.
+  * [Shaun Spaulding (Youtube)](https://www.youtube.com/channel/UCn7FE3Tx391g1tWPv-1tv7Q?spfreload=10)
 ***
 ## **Sprite Sheets**
 Game maker has its own Sprite creator tool, but these can be good references
@@ -113,7 +125,9 @@ These are links that should help you learn more about Unity. Before you start a 
 [8]: http://www.co-optimus.com/images/upload/image/reviews/Mercenary%20Kings/MercenaryKings04.jpg
 [9]: https://www.youtube.com/watch?v=c0aPKy8-qsE
 [10]: http://cdn2.ubergizmo.com/wp-content/uploads/2014/02/metal-slug-3-big.jpg
-[11]: http://geekandsundry.com/wp-content/uploads/2015/10/undertale5.jpg
+[11]: http://game-trends.com/wp-content/uploads/2016/04/undertale-1280x640.png
 [12]: https://www.youtube.com/watch?v=TbyiFK9hZLw
-[13]: http://cdn.akamai.steamstatic.com/steam/apps/219150/header.jpg?t=1498680087
+[13]: https://lh3.googleusercontent.com/iO0AO9PhJ6XFjfawsVPOIB_J8pkbPh6Zq2eajyzelVCNUvwh9TDsoILfbg7sRxu2Ow=h900
 [14]: https://www.youtube.com/watch?v=2n_BinoS1Ug
+[15]: http://www.heart-machine.com/wp-content/uploads/2015/01/HLD_Screenshot_01_rise_1080.png
+[16]: https://www.youtube.com/watch?v=_2Hk0s1ThEk
